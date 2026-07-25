@@ -1,0 +1,38 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://b6yoa1axys0ue"
+path.s3tc="res://.godot/imported/testmapzeld_k_taru04.png-21dcd7cc0f56e241ba3d47e17d7019fd.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "f47cabe9a63b60035ec5d258dbd73165"
+}
+
+[deps]
+
+source_file="res://room/testmapzeld_k_taru04.png"
+dest_files=["res://.godot/imported/testmapzeld_k_taru04.png-21dcd7cc0f56e241ba3d47e17d7019fd.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0
